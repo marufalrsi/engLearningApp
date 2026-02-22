@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css" integrity="sha512-WxpJXPm/Is1a/dzEdhdaoajpgizHQimaLGL/QqUIAjIihlQqlPQb1V9vkGs9+VzXD7rgI6O+UsSKl4u5K36Ydw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="navbar px-15 py-10  bg-[#BADEFF28] shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a><img src="./assets/fa-circle-question.png">FAQ</a></li>
+        <li>
+          <a><img src="./assets/fa-book-open.png" alt=""> Learn</a>
+        </li>
+        <li><a><img src="./assets/fa-arrow-right-from-bracket.png" alt="">Logout</a></li>
+      </ul>
+    </div>
+    <h1 class="font-bold text-3xl">Englih</h1>
+    <img src="./assets/logo.png" alt="">
+    <h1 class="font-bold text-3xl">জানালা</h1>
+   </div>
+  <div class="navbar-end gap-3 hidden md:flex">
+    <button class="btn btn-outline btn-primary"><img src="./assets/fa-circle-question.png">FAQ</button>
+    <button class="btn btn-outline btn-primary"><img src="./assets/fa-book-open.png" alt=""> Learn</button>
+    <button class="btn btn-outline btn-primary"><img src="./assets/fa-arrow-right-from-bracket.png" alt="">Logout</button>
+  </div>
+</div>
+<div class="flex flex-col-reverse md:flex-row items-center justify-between px-15">
+    <div>
+    <h1 class="text-6xl font-bold"><span class="text-6xl font-bold text-sky-400">English</span> is easy</h1>
+    <p class="pt-10">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br>আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে <br>যাবে অন্য একটি Level এ</p>
+    <div class="flex flex-col gap-4 py-3">
+  <div>
+  <input type="email" class="input" placeholder="Enter Your Name" />
+  </div>
+  <div>
+  <input type="password" class="input" placeholder="Password" />
+  </div>
+  <div>
+  <button class="btn btn-active btn-primary">Primary</button>
+  </div>
+  </div>
+    </div>
+    <div>
+      <img src="./assets/hero-student.png" alt="">
+    </div>
+</div>
+<h1 class="text-center text-5xl font-bold pt-60"><span class="text-sky-400">Let's</span> Learn Vocabularies</h1>
+    <div id="lsnd" class="text-center my-10">
+    </div>
+    <div class="w-100 m-auto pb-4">
+    <div class="join">
+  <div>
+    <label class="input validator join-item">
+      <input id="textv." type="email" placeholder="search a word" required />
+    </label>
+  </div>
+  <button onclick="search()" class="btn btn-neutral join-item">Search</button>
+</div>
+</div>
+    <div id="wordnplace" class="text-center bg-[#F8F8F8] my-20 py-20">
+<h1>আপনি এখনো কোন Lesson Select করেন ন</h1>
+<p class="text-4xl">একটি Lesson Select করুন।</p>
+    </div>
+    <div id="wordnfound" class="bg-[#F8F8F8] my-20 py-20 hidden">
+    <img class="m-auto" src="./assets/alert-error.png" alt="">
+    <p class="text-center">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
+    <p class="text-center text-4xl">নেক্সট Lesson এ যান</p>
+    </div>
+    <div id="wordplace" class="bg-[#F8F8F8] grid grid-cols-3 gap-6 p-6 rounded- justify-between mx-15 hidden">
+        </div>
+<dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
+  <div class="modal-box">
+    <div id="detailinfo">
+        
+    </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+     <div id="sppner" class="m-auto w-15 hidden"><span class="loading loading-spinner loading-xl"></span></div>
+<script src="./script.js"></script>
+</body>
+</html>
